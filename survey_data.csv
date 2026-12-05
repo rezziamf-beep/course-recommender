@@ -1,0 +1,416 @@
+shs_strand,gwa,math_grade,science_grade,english_grade,riasec_r,riasec_i,riasec_a,riasec_s,riasec_e,riasec_c,program_group
+STEM,90.3,88.7,97.1,86.6,2.02,3.98,2.06,4.56,5,3.51,Health Sciences
+HUMSS,88.7,89.7,83.7,87.0,4.32,3.06,5,4.23,3.73,1.98,"Social Sciences, Communication, Criminology and Arts"
+GAS,88.1,87.6,86.2,90.5,3.83,2.7,4.02,3.43,3.18,3.1,"Social Sciences, Communication, Criminology and Arts"
+HUMSS,87.5,82.1,89.1,80.8,2.91,4.8,2.43,4.48,2.59,3.12,Education and Teacher Training
+ABM,79.3,90.3,77.2,82.5,2.31,2.88,1.25,2.73,4.61,5,"Business, Accountancy, Hospitality and Tourism"
+TVL,86.0,86.0,84.3,87.1,2.76,4.49,3.33,1.52,1.82,2.59,Information Technology and Computing
+STEM,88.8,85.2,93.7,90.2,3.06,5,3.36,3.53,2.53,3.69,Health Sciences
+ABM,84.8,80.6,86.0,84.1,2.71,3.9,3.51,2.84,4.48,5,"Business, Accountancy, Hospitality and Tourism"
+ABM,86.2,88.5,81.8,93.3,2.84,2.32,2.26,3.32,5,3.13,"Business, Accountancy, Hospitality and Tourism"
+STEM,90.6,96.2,88.0,88.1,4.31,4.18,1.74,2.31,2.15,3.19,"Engineering, Architecture and Industrial Technology"
+GAS,86.7,84.9,87.5,88.7,2.85,4.02,2.68,4.61,2.59,2.35,Education and Teacher Training
+ABM,82.4,81.2,83.8,86.4,1.73,2.93,1.19,2.7,3.8,5,"Business, Accountancy, Hospitality and Tourism"
+TVL,85.0,87.1,81.2,84.7,3.37,4.01,2.08,2.53,2.21,4.65,Information Technology and Computing
+ABM,88.5,84.7,85.0,92.6,3.03,1.8,2.56,4.76,3.92,3.24,"Social Sciences, Communication, Criminology and Arts"
+HUMSS,82.4,88.5,77.2,84.4,2.43,2.71,4.59,2.83,3.64,2.41,"Social Sciences, Communication, Criminology and Arts"
+STEM,86.3,95.0,84.7,87.1,4.63,3.22,1.58,2.01,3.84,3.8,Information Technology and Computing
+STEM,82.2,84.8,86.2,76.5,4.39,4.42,2.9,2.16,3.45,3.01,"Engineering, Architecture and Industrial Technology"
+GAS,86.9,89.0,82.4,91.9,3.64,4.95,2.55,2.73,2.13,2.78,"Agriculture, Fisheries and Natural Sciences"
+GAS,89.6,89.8,79.6,90.1,3.46,2.65,4.28,5,3.52,2.48,Education and Teacher Training
+ABM,80.3,81.2,78.9,88.0,2.59,2.88,2.51,2.39,4.15,3.53,"Business, Accountancy, Hospitality and Tourism"
+STEM,89.8,94.7,89.2,89.9,4.17,3.94,3.09,3.2,4.61,2.47,"Engineering, Architecture and Industrial Technology"
+HUMSS,83.6,83.4,79.8,86.3,3.99,2.85,3.59,4.28,3.21,1.25,"Social Sciences, Communication, Criminology and Arts"
+TVL,84.1,87.7,82.2,87.9,2.5,1.7,3.19,4.14,2.09,3.94,Education and Teacher Training
+ABM,84.6,82.7,85.3,87.3,2.64,2.48,2.77,3.8,4.97,3.25,"Business, Accountancy, Hospitality and Tourism"
+GAS,85.2,83.1,81.8,84.7,2.15,3.37,1.43,1.75,5,4.15,"Business, Accountancy, Hospitality and Tourism"
+GAS,87.1,91.0,78.9,90.5,2.9,1.8,2.29,5,3.84,4.3,Education and Teacher Training
+STEM,85.9,89.2,90.0,79.8,3.57,4.37,2.91,2.23,2.42,3.84,"Engineering, Architecture and Industrial Technology"
+ABM,82.3,82.6,72.7,92.3,2.91,2.22,4.38,2.58,3.49,2.9,"Social Sciences, Communication, Criminology and Arts"
+STEM,85.5,87.9,85.8,87.9,2.46,5,3.37,2.12,3.27,4.11,Information Technology and Computing
+GAS,79.6,86.4,80.1,78.5,3.23,1.96,1.54,3.36,4.4,4.29,"Business, Accountancy, Hospitality and Tourism"
+STEM,91.0,91.2,89.8,86.7,2.55,5,1.5,4.07,2.37,3.32,Health Sciences
+HUMSS,85.9,81.6,80.0,95.5,3.2,2.13,5,4.45,3.1,2.73,"Social Sciences, Communication, Criminology and Arts"
+GAS,94.3,95.4,96.2,86.0,4.65,2.66,2.77,2.4,1.94,3.13,"Engineering, Architecture and Industrial Technology"
+STEM,96.9,94.8,91.3,87.5,1.46,4.01,1.6,5,1.91,3.38,Health Sciences
+GAS,83.2,79.5,84.1,88.7,2.9,2.79,4.03,3.54,3.13,4.79,"Social Sciences, Communication, Criminology and Arts"
+STEM,93.7,83.2,95.4,89.8,2.36,3.91,2.01,5,1.73,3.76,Health Sciences
+STEM,90.6,90.2,88.8,88.3,3.82,3.96,3.28,3.62,2.67,3.51,"Agriculture, Fisheries and Natural Sciences"
+STEM,91.3,87.8,88.2,90.0,3.21,4.39,3.51,3.78,4.25,1.69,Health Sciences
+STEM,87.7,91.9,84.2,88.1,2.36,3.33,1.79,3.6,1.74,5,Health Sciences
+GAS,82.4,90.6,80.8,85.5,1.5,4.17,3.77,3.27,2.27,3.7,"Social Sciences, Communication, Criminology and Arts"
+TVL,90.6,90.4,91.6,85.2,3.02,4.76,2.57,2.8,2.31,2.44,"Agriculture, Fisheries and Natural Sciences"
+TVL,84.5,79.2,86.7,86.2,3.2,4.9,2.58,4.19,2.52,3.69,"Agriculture, Fisheries and Natural Sciences"
+STEM,83.5,86.9,89.5,80.6,3.78,5,2.5,2.27,1.88,3.03,"Agriculture, Fisheries and Natural Sciences"
+STEM,90.4,90.2,84.9,87.6,3.88,4.89,1.95,3.73,2.26,2.72,"Agriculture, Fisheries and Natural Sciences"
+STEM,84.0,87.6,84.7,89.3,4.22,4.0,3.82,2.5,1.88,1.96,"Agriculture, Fisheries and Natural Sciences"
+HUMSS,87.5,87.9,88.6,92.1,2.89,2.64,2.38,5,2.52,2.34,Education and Teacher Training
+TVL,91.7,87.7,84.3,87.9,3.44,5,3.07,2.86,2.74,2.33,"Engineering, Architecture and Industrial Technology"
+GAS,85.9,84.8,89.8,83.8,1.95,3.63,2.25,3.21,3.39,2.73,Education and Teacher Training
+STEM,84.9,82.5,82.2,87.0,4.04,4.91,3.02,3.1,1.71,3.46,"Agriculture, Fisheries and Natural Sciences"
+ABM,83.3,87.6,84.9,86.8,2.61,2.91,3.53,3.77,3.56,3.82,"Business, Accountancy, Hospitality and Tourism"
+GAS,87.7,83.5,88.3,90.8,3.72,4.28,1.31,3.24,1.83,2.86,"Agriculture, Fisheries and Natural Sciences"
+GAS,92.4,93.7,88.7,84.6,3.46,1.18,3.24,5,3.1,2.94,Education and Teacher Training
+GAS,81.2,87.1,76.0,88.9,1.9,2.33,2.72,5,4.32,1.65,Education and Teacher Training
+TVL,84.9,79.5,84.8,88.0,3.84,2.92,3.6,2.6,3.19,4.89,"Business, Accountancy, Hospitality and Tourism"
+STEM,93.9,89.4,90.1,93.5,4.53,4.51,2.65,2.57,2.64,3.19,"Agriculture, Fisheries and Natural Sciences"
+GAS,91.2,92.0,89.5,90.8,2.24,3.56,2.06,4.3,1.34,3.49,Health Sciences
+STEM,87.1,85.2,88.0,93.8,3.58,1.83,3.43,4.98,4.19,3.22,Education and Teacher Training
+TVL,84.0,81.0,84.4,84.5,4.02,4.36,2.31,3.34,3.11,3.61,"Agriculture, Fisheries and Natural Sciences"
+STEM,85.3,86.9,88.1,85.6,3.58,4.81,4.06,1.62,2.58,3.85,Information Technology and Computing
+HUMSS,85.6,81.2,85.8,86.5,3.01,3.26,1,5,4.35,2.13,Education and Teacher Training
+ABM,86.8,88.3,76.6,93.9,3.5,2.31,4.16,3.65,4.21,2.5,"Social Sciences, Communication, Criminology and Arts"
+TVL,87.2,88.7,93.0,89.3,4.23,4.51,2.22,2.87,2.39,3.27,"Engineering, Architecture and Industrial Technology"
+GAS,84.5,82.5,77.4,88.1,2.65,1.56,3.23,3.83,4.64,3.41,"Business, Accountancy, Hospitality and Tourism"
+STEM,87.4,89.1,90.5,82.9,1.89,3.74,3.62,4.48,2.03,2.38,Health Sciences
+GAS,87.9,89.8,80.1,91.2,2.76,4.56,2.8,4.37,3.37,3.66,Education and Teacher Training
+TVL,93.3,95.1,91.2,84.9,5,3.89,2.64,1.71,2.91,3.0,"Engineering, Architecture and Industrial Technology"
+ABM,83.1,84.4,84.0,84.3,2.58,2.72,3.81,3.24,5,5,"Business, Accountancy, Hospitality and Tourism"
+TVL,88.9,89.8,89.4,89.7,1.16,3.33,1.81,3.07,5,3.3,"Business, Accountancy, Hospitality and Tourism"
+GAS,80.7,85.8,81.3,81.7,1,3.06,2.55,5,4.18,3.68,"Business, Accountancy, Hospitality and Tourism"
+TVL,87.4,86.0,85.7,86.8,2.97,3.52,2.68,2.35,3.19,3.64,Information Technology and Computing
+HUMSS,78.1,77.9,77.9,78.2,2.44,3.69,2.89,3.95,2.41,4.52,Education and Teacher Training
+STEM,88.3,84.6,87.9,92.2,3.42,5,2.64,1.39,2.16,4.26,Information Technology and Computing
+HUMSS,86.5,88.2,89.5,83.2,2.16,1.49,4.29,4.54,4.16,3.13,"Social Sciences, Communication, Criminology and Arts"
+STEM,90.2,86.9,87.7,88.2,3.45,4.35,2.3,4.15,2.3,3.96,"Engineering, Architecture and Industrial Technology"
+HUMSS,83.2,85.0,82.4,84.5,1.73,2.9,3.63,4.78,3.06,3.41,Education and Teacher Training
+TVL,90.7,90.0,91.0,89.8,4.58,3.99,2.59,1.81,2.28,3.76,Information Technology and Computing
+GAS,89.8,91.3,84.5,88.8,2.18,2.09,3.85,3.78,3.71,2.26,Education and Teacher Training
+GAS,85.4,84.4,85.5,91.5,1.86,1.55,3.13,4.46,2.75,3.38,Education and Teacher Training
+ABM,81.6,87.3,76.8,83.9,1.72,3.01,2.01,2.63,3.36,2.15,"Business, Accountancy, Hospitality and Tourism"
+HUMSS,85.6,88.0,89.1,83.3,1.11,4.36,1.62,4.86,3.26,2.65,Health Sciences
+HUMSS,90.6,90.1,86.8,88.0,1.86,2.71,2.65,4.33,1.94,2.91,Education and Teacher Training
+HUMSS,87.9,90.6,83.7,86.0,2.47,3.64,3.06,4.57,3.61,2.36,Education and Teacher Training
+HUMSS,86.5,88.3,88.3,90.4,2.5,2.63,4.37,4.61,2.44,4.14,Education and Teacher Training
+HUMSS,83.1,84.1,87.2,85.5,3.27,1.7,1.7,4.35,2.94,1.65,Education and Teacher Training
+ABM,83.0,83.8,83.5,81.3,1,2.21,4.13,3.26,3.19,4.01,"Business, Accountancy, Hospitality and Tourism"
+TVL,82.2,86.7,80.6,83.5,3.76,3.23,3.78,2.85,3.14,4.13,"Social Sciences, Communication, Criminology and Arts"
+STEM,85.4,83.3,86.6,85.9,2.89,4.81,2.09,1,1,4.01,Information Technology and Computing
+ABM,84.4,81.3,83.2,85.6,2.14,2.84,1.27,2.33,4.83,4.63,"Business, Accountancy, Hospitality and Tourism"
+STEM,85.7,90.2,85.0,79.9,3.69,3.73,3.62,1.93,1.65,3.21,Information Technology and Computing
+GAS,83.4,81.7,86.5,84.3,2.78,3.23,3.78,3.86,4.21,4.03,Education and Teacher Training
+GAS,85.2,84.7,86.0,87.5,2.21,4.41,3.6,5,3.75,1.76,Education and Teacher Training
+TVL,92.3,89.8,88.6,88.9,4.99,4.3,2.56,3.88,1.23,2.52,"Agriculture, Fisheries and Natural Sciences"
+STEM,89.1,92.4,91.7,84.6,3.31,3.72,2.7,4.8,2.46,1.4,Health Sciences
+ABM,84.6,90.2,86.1,79.9,1.36,2.51,3.06,2.35,2.56,4.84,"Business, Accountancy, Hospitality and Tourism"
+HUMSS,84.6,90.2,84.2,87.2,2.22,3.56,3.31,3.7,5,1,"Social Sciences, Communication, Criminology and Arts"
+STEM,86.7,89.3,86.5,85.5,4.17,3.8,3.48,1.86,2.09,2.43,"Agriculture, Fisheries and Natural Sciences"
+TVL,89.5,93.8,87.1,86.6,3.94,3.74,2.35,3.57,4.43,3.84,"Business, Accountancy, Hospitality and Tourism"
+GAS,87.6,91.0,86.3,77.1,2.92,3.72,3.12,2.73,3.8,2.58,Information Technology and Computing
+STEM,83.0,79.0,95.5,85.8,3.19,3.42,2.02,1,2.85,4.29,"Agriculture, Fisheries and Natural Sciences"
+ABM,86.5,90.5,83.0,82.8,3.13,2.88,1.55,4.22,3.33,3.61,Education and Teacher Training
+TVL,86.9,91.4,82.7,88.5,1.91,1.92,2.7,5,3.88,2.73,Education and Teacher Training
+ABM,84.9,88.2,80.7,84.0,2.3,4.12,2.35,3.62,3.5,3.84,"Business, Accountancy, Hospitality and Tourism"
+STEM,90.1,88.1,85.2,88.1,3.62,4.73,1.31,3.73,3.08,2.21,"Agriculture, Fisheries and Natural Sciences"
+TVL,83.9,84.0,79.8,93.1,3.91,3.13,3.76,2.42,5,4.97,"Business, Accountancy, Hospitality and Tourism"
+HUMSS,85.2,82.1,76.4,88.4,2.68,2.16,4.9,5,3.17,2.63,"Social Sciences, Communication, Criminology and Arts"
+GAS,87.9,78.8,90.2,90.8,3.31,3.19,2.07,4.31,3.01,3.69,Health Sciences
+STEM,88.7,88.8,88.5,87.6,2.74,4.83,2.84,1.74,2.1,3.4,Information Technology and Computing
+STEM,87.6,92.8,84.7,88.9,2.68,4.25,1.65,4.22,1.7,3.41,Health Sciences
+STEM,87.9,87.0,90.6,82.2,3.33,3.6,2.78,2.81,1.61,1.7,"Agriculture, Fisheries and Natural Sciences"
+ABM,88.7,92.9,89.0,88.7,3.31,2.51,4.08,4.84,3.48,3.73,"Social Sciences, Communication, Criminology and Arts"
+ABM,83.8,91.4,88.0,78.0,2.37,2.64,1.79,3.9,5,2.94,"Business, Accountancy, Hospitality and Tourism"
+HUMSS,83.6,80.2,83.7,88.4,3.18,2.66,3.98,5,3.02,3.41,"Social Sciences, Communication, Criminology and Arts"
+STEM,89.5,92.6,87.7,88.4,1.63,3.16,2.23,4.71,2.85,3.57,Health Sciences
+STEM,87.5,92.0,85.7,89.1,1,2.29,2.35,3.74,3.0,3.28,Education and Teacher Training
+GAS,85.9,83.3,84.1,87.2,3.32,3.41,3.14,1.38,2.91,2.88,"Agriculture, Fisheries and Natural Sciences"
+ABM,80.7,84.3,78.4,85.8,3.25,1.92,2.55,3.78,4.8,4.52,"Business, Accountancy, Hospitality and Tourism"
+TVL,89.2,91.4,87.6,86.0,4.28,4.7,3.21,2.84,1.35,4.43,Information Technology and Computing
+HUMSS,86.3,87.9,81.8,82.5,3.51,1.99,3.79,3.78,5,4.02,"Social Sciences, Communication, Criminology and Arts"
+TVL,84.3,87.4,85.1,82.2,2.77,5,1.77,2.35,2.71,1.64,Information Technology and Computing
+STEM,90.1,88.3,89.6,85.5,2.47,3.87,3.63,2.42,1.9,4.16,Information Technology and Computing
+HUMSS,86.0,80.0,82.1,91.3,3.51,3.85,3.04,3.97,3.66,3.57,"Social Sciences, Communication, Criminology and Arts"
+STEM,87.0,77.2,85.5,90.0,1.33,4.11,2.63,1.84,3.34,2.85,Information Technology and Computing
+STEM,85.9,86.6,92.9,81.3,3.53,3.27,2.84,2.37,2.02,2.37,"Engineering, Architecture and Industrial Technology"
+STEM,89.2,91.3,87.2,82.8,2.71,2.33,4.63,5,1.36,3.85,Education and Teacher Training
+STEM,82.5,92.2,77.1,83.0,2.6,4.07,4.92,2.59,2.02,2.61,Information Technology and Computing
+STEM,89.7,84.0,96.5,88.1,3.38,1.94,2.98,3.77,1.93,1.87,"Agriculture, Fisheries and Natural Sciences"
+ABM,79.9,85.6,73.4,85.9,3.02,2.11,2.72,4.94,3.36,2.9,"Business, Accountancy, Hospitality and Tourism"
+TVL,82.3,86.5,80.7,83.0,2.34,2.58,4.98,3.71,4.82,3.11,"Business, Accountancy, Hospitality and Tourism"
+STEM,82.6,83.8,79.4,91.5,2.04,4.41,1,5,2.0,3.71,Health Sciences
+ABM,88.2,80.4,85.3,90.4,1.75,3.47,2.03,2.59,3.14,4.72,"Business, Accountancy, Hospitality and Tourism"
+STEM,85.0,89.5,88.0,83.2,2.58,5,2.15,2.6,2.94,2.21,Information Technology and Computing
+TVL,88.9,89.3,88.4,81.0,4.92,5,2.77,3.75,3.29,3.74,"Engineering, Architecture and Industrial Technology"
+TVL,86.5,88.3,93.9,87.4,3.94,4.65,2.07,2.12,2.74,3.4,"Agriculture, Fisheries and Natural Sciences"
+HUMSS,84.8,80.5,92.9,81.4,2.67,2.47,2.38,2.1,3.36,5,"Business, Accountancy, Hospitality and Tourism"
+GAS,90.3,86.2,82.3,88.6,3.23,4.17,4.83,3.52,3.95,2.5,"Social Sciences, Communication, Criminology and Arts"
+STEM,83.4,82.6,84.8,89.6,2.47,5,3.41,2.96,2.62,2.94,Information Technology and Computing
+STEM,88.4,89.3,89.5,78.3,4.97,3.13,4.85,2.27,2.46,3.45,"Engineering, Architecture and Industrial Technology"
+STEM,89.0,92.7,92.2,89.8,3.49,4.36,4.15,2.38,2.01,2.72,"Engineering, Architecture and Industrial Technology"
+GAS,88.8,85.4,89.1,85.7,3.01,2.32,3.48,2.94,3.2,5,"Engineering, Architecture and Industrial Technology"
+GAS,81.9,85.4,89.7,74.6,1.67,2.53,3.34,4.82,3.02,2.62,Education and Teacher Training
+ABM,81.4,84.9,79.4,82.3,2.05,2.55,5,3.96,3.93,4.07,"Business, Accountancy, Hospitality and Tourism"
+ABM,82.3,85.7,87.2,79.7,2.68,2.45,3.33,1.93,4.9,3.03,"Business, Accountancy, Hospitality and Tourism"
+STEM,81.7,80.6,89.4,83.8,2.41,4.13,1.97,3.48,2.77,1.84,Health Sciences
+TVL,84.1,88.1,79.7,77.1,3.51,3.12,2.47,3.05,3.26,3.03,"Business, Accountancy, Hospitality and Tourism"
+TVL,88.4,89.9,86.7,90.6,2.4,3.49,2.16,3.1,4.5,4.1,"Business, Accountancy, Hospitality and Tourism"
+STEM,85.7,87.1,85.2,84.2,3.75,5,1.44,4.22,1.16,2.95,Health Sciences
+HUMSS,86.7,84.5,83.2,86.8,5,2.58,4.06,4.64,3.9,2.62,"Social Sciences, Communication, Criminology and Arts"
+ABM,90.7,91.8,79.0,90.2,1.42,1.72,1.77,1.72,4.56,2.32,"Business, Accountancy, Hospitality and Tourism"
+ABM,87.5,92.8,81.7,91.2,3.1,1.05,2.76,3.06,3.8,3.31,"Business, Accountancy, Hospitality and Tourism"
+TVL,86.1,84.0,86.7,89.7,1.74,2.62,3.4,3.58,3.03,2.51,Education and Teacher Training
+ABM,82.3,84.4,79.3,86.2,3.25,2.53,3.2,3.42,4.09,3.88,"Business, Accountancy, Hospitality and Tourism"
+HUMSS,86.4,88.2,89.2,93.2,3.09,4.12,3.64,3.35,2.76,3.45,Education and Teacher Training
+GAS,92.3,87.5,86.8,95.0,1.76,2.53,2.25,4.74,4.58,3.57,Education and Teacher Training
+STEM,87.6,81.1,93.0,88.8,4.42,5,3.02,2.38,3.38,2.51,"Engineering, Architecture and Industrial Technology"
+STEM,87.8,87.1,89.0,82.1,4.84,3.91,3.11,3.25,2.36,1.97,"Agriculture, Fisheries and Natural Sciences"
+STEM,90.9,97.0,90.6,86.8,2.81,4.54,2.51,3.29,2.41,1.63,"Agriculture, Fisheries and Natural Sciences"
+HUMSS,83.9,79.7,88.8,89.5,3.3,3.23,4.59,5,1,3.24,"Social Sciences, Communication, Criminology and Arts"
+GAS,85.0,81.3,79.5,92.7,3.95,3.66,4.51,4.77,2.93,3.42,"Social Sciences, Communication, Criminology and Arts"
+TVL,85.7,84.9,81.4,83.8,2.13,4.4,4.05,3.55,3.29,5,Information Technology and Computing
+GAS,87.5,86.8,81.1,89.7,3.23,4.87,2.74,5,3.74,3.65,Education and Teacher Training
+ABM,85.3,85.2,82.8,88.8,2.65,2.94,2.6,4.67,4.55,3.87,"Business, Accountancy, Hospitality and Tourism"
+GAS,84.4,79.9,87.5,91.8,1.76,3.5,1.76,4.84,2.79,3.77,Education and Teacher Training
+HUMSS,88.1,89.6,87.6,87.9,1,2.78,1.33,5,2.46,2.99,Health Sciences
+HUMSS,89.8,84.2,78.4,93.4,2.38,1.83,4.79,5,5,2.13,"Social Sciences, Communication, Criminology and Arts"
+STEM,83.7,87.8,82.2,81.7,3.18,3.98,1.49,3.44,1.69,4.07,Health Sciences
+GAS,82.7,83.4,86.3,89.8,1.53,2.9,3.27,5,3.64,3.83,Education and Teacher Training
+STEM,87.8,87.6,87.0,88.3,3.39,5,3.17,2.39,1,2.71,"Agriculture, Fisheries and Natural Sciences"
+TVL,86.1,81.1,93.6,82.7,5,4.09,1.89,1,3.65,3.59,"Engineering, Architecture and Industrial Technology"
+HUMSS,85.8,81.3,83.7,89.0,1.66,2.11,1.46,5,2.85,2.82,Education and Teacher Training
+GAS,85.8,88.1,78.3,81.4,3.93,2.27,4.79,4.51,1.51,3.49,"Social Sciences, Communication, Criminology and Arts"
+ABM,82.8,89.0,82.2,80.7,3.65,2.28,1.92,3.74,5,5,"Business, Accountancy, Hospitality and Tourism"
+GAS,85.6,88.6,92.2,82.1,4.66,3.99,3.65,2.37,2.74,2.93,"Agriculture, Fisheries and Natural Sciences"
+STEM,84.5,86.5,82.6,93.0,3.18,5,2.86,2.43,1.88,3.58,"Agriculture, Fisheries and Natural Sciences"
+ABM,84.5,87.3,79.6,86.2,2.98,1.75,2.94,3.99,4.68,3.51,"Business, Accountancy, Hospitality and Tourism"
+GAS,83.2,85.1,77.3,94.9,2.93,1.52,2.82,2.68,4.25,3.72,"Social Sciences, Communication, Criminology and Arts"
+GAS,87.3,91.9,88.7,85.3,3.61,3.32,2.55,4.63,2.52,2.98,Health Sciences
+GAS,89.8,89.9,84.3,79.7,3.76,5,2.65,2.21,3.46,1.95,Information Technology and Computing
+TVL,89.8,88.9,91.9,85.1,4.78,3.3,2.63,3.01,3.65,2.95,"Engineering, Architecture and Industrial Technology"
+HUMSS,86.7,84.5,81.2,87.3,2.32,3.93,1.02,4.15,3.21,2.99,Education and Teacher Training
+HUMSS,85.0,84.4,76.0,90.1,3.34,3.41,3.94,4.7,5,2.39,"Social Sciences, Communication, Criminology and Arts"
+STEM,87.2,87.6,90.2,90.4,3.98,3.91,3.74,1.2,1.41,3.29,"Engineering, Architecture and Industrial Technology"
+GAS,85.8,84.4,84.8,82.3,3.47,2.63,1.69,3.52,5,4.67,"Business, Accountancy, Hospitality and Tourism"
+HUMSS,79.4,79.1,76.1,82.3,3.16,3.57,4.45,3.56,4.25,3.45,"Social Sciences, Communication, Criminology and Arts"
+HUMSS,87.3,86.2,84.1,85.9,3.92,1.61,2.73,2.99,4.49,2.57,"Business, Accountancy, Hospitality and Tourism"
+GAS,86.1,89.3,90.9,82.3,2.37,3.75,2.7,3.82,4.52,3.01,Education and Teacher Training
+GAS,85.0,86.8,80.7,87.9,1.88,4.35,1.98,3.89,3.31,3.89,Education and Teacher Training
+STEM,85.4,94.0,78.6,83.3,2.77,3.46,2.71,4.34,2.82,2.56,Education and Teacher Training
+HUMSS,89.2,81.2,90.4,88.4,1.75,2.94,3.67,4.45,3.07,2.53,Education and Teacher Training
+ABM,80.7,85.2,82.5,80.6,4.62,4.77,3.11,1,2.84,2.64,Information Technology and Computing
+STEM,86.9,80.3,90.4,87.0,1.65,2.8,2.09,2.03,2.84,3.36,Information Technology and Computing
+TVL,80.1,86.2,81.9,84.6,2.25,2.53,2.57,3.28,4.86,5,"Business, Accountancy, Hospitality and Tourism"
+ABM,87.4,87.4,81.5,92.3,2.56,3.9,2.7,3.44,4.39,2.55,"Business, Accountancy, Hospitality and Tourism"
+STEM,87.5,86.1,90.0,87.2,4.53,5,1.14,2.18,2.95,3.2,"Agriculture, Fisheries and Natural Sciences"
+STEM,87.3,90.4,86.3,84.9,2.33,4.81,2.26,2.39,2.52,3.4,Information Technology and Computing
+TVL,82.8,82.5,84.1,88.0,2.19,2.28,2.65,3.47,3.97,2.81,"Business, Accountancy, Hospitality and Tourism"
+STEM,83.9,79.2,92.3,84.7,4.2,3.86,2.2,2.14,2.72,3.28,"Engineering, Architecture and Industrial Technology"
+TVL,79.9,82.8,84.8,81.6,4.81,4.35,2.05,1.87,2.1,2.6,"Agriculture, Fisheries and Natural Sciences"
+STEM,84.3,82.2,85.8,78.0,3.06,2.95,3.21,2.83,3.17,2.71,"Agriculture, Fisheries and Natural Sciences"
+GAS,85.3,90.2,82.9,85.8,4.18,3.4,3.43,3.95,4.18,2.13,Education and Teacher Training
+STEM,89.1,98.2,85.2,83.7,4.71,3.65,3.92,1.67,2.91,2.58,"Engineering, Architecture and Industrial Technology"
+TVL,81.3,81.9,78.4,85.9,1.86,2.19,3.21,1.85,4.43,3.61,"Business, Accountancy, Hospitality and Tourism"
+HUMSS,83.9,79.2,79.7,94.5,4.7,2.43,3.58,2.74,3.9,3.01,"Social Sciences, Communication, Criminology and Arts"
+STEM,86.6,85.4,92.6,84.7,2.43,3.99,3.38,5,3.69,3.67,Education and Teacher Training
+STEM,81.8,83.4,83.9,78.9,2.06,4.49,1,2.66,2.09,1.85,Information Technology and Computing
+HUMSS,83.4,86.4,90.3,81.5,2.26,3.58,4.71,3.74,3.92,2.76,"Social Sciences, Communication, Criminology and Arts"
+GAS,89.8,92.7,87.8,84.5,3.76,4.39,2.8,4.66,3.03,2.66,"Agriculture, Fisheries and Natural Sciences"
+STEM,84.6,86.2,91.2,80.4,4.32,5,2.57,2.37,3.25,2.77,"Engineering, Architecture and Industrial Technology"
+ABM,85.0,86.2,86.6,75.6,3.09,1,3.22,1.78,5,4.12,"Business, Accountancy, Hospitality and Tourism"
+STEM,93.1,93.5,90.4,90.7,4.17,3.06,3.89,2.62,1.29,4.36,"Engineering, Architecture and Industrial Technology"
+TVL,80.7,87.5,85.4,80.3,3.27,2.89,2.3,2.47,2.78,2.7,Information Technology and Computing
+GAS,88.5,90.0,86.5,86.8,1.8,4.03,3.99,1.94,1.78,2.31,Information Technology and Computing
+TVL,83.7,86.7,87.0,87.0,2.01,4.18,2.64,2.15,2.55,2.79,Information Technology and Computing
+ABM,82.6,86.5,85.0,87.2,1.9,1.93,2.07,2.98,4.93,3.63,"Business, Accountancy, Hospitality and Tourism"
+TVL,88.8,86.4,89.9,83.8,3.48,4.93,2.63,4.44,3.59,3.23,Information Technology and Computing
+STEM,83.4,88.9,88.5,81.8,2.85,4.8,2.69,3.33,2.43,3.37,Health Sciences
+STEM,90.3,91.5,87.2,93.1,3.12,3.49,2.52,4.71,2.9,2.97,Education and Teacher Training
+GAS,88.1,91.9,76.3,95.8,1.61,2.49,2.69,3.98,2.21,2.0,"Social Sciences, Communication, Criminology and Arts"
+HUMSS,87.9,89.3,79.6,86.7,2.92,4.37,5,4.38,2.72,2.5,"Social Sciences, Communication, Criminology and Arts"
+STEM,80.0,77.7,83.3,81.7,3.66,3.48,3.01,3.82,3.59,3.13,"Agriculture, Fisheries and Natural Sciences"
+ABM,86.4,84.8,81.6,87.1,3.29,2.77,2.91,2.01,3.07,3.8,"Business, Accountancy, Hospitality and Tourism"
+TVL,89.3,87.7,95.6,87.9,3.72,5,2.54,1.88,2.55,2.32,"Engineering, Architecture and Industrial Technology"
+STEM,90.8,94.2,88.9,82.9,2.45,4.27,2.43,3.62,1.67,3.05,Health Sciences
+ABM,82.1,82.1,77.3,82.4,2.72,2.56,2.14,3.07,4.58,1.94,"Business, Accountancy, Hospitality and Tourism"
+GAS,82.7,83.2,81.0,78.5,1.63,3.45,1.23,2.18,4.43,3.19,"Business, Accountancy, Hospitality and Tourism"
+STEM,84.1,84.4,81.3,82.0,5,3.48,2.32,2.74,1.31,3.31,"Agriculture, Fisheries and Natural Sciences"
+HUMSS,83.0,89.2,77.2,85.9,2.71,3.38,2.13,2.18,3.32,3.03,"Social Sciences, Communication, Criminology and Arts"
+STEM,91.1,82.8,92.3,94.6,3.57,4.47,3.17,5,1.27,2.66,Health Sciences
+TVL,80.6,91.0,78.3,83.6,2.01,1.56,1.94,3.4,3.95,3.54,"Business, Accountancy, Hospitality and Tourism"
+GAS,81.7,88.6,75.7,84.4,3.64,1.75,4.26,3.51,4.36,2.56,"Social Sciences, Communication, Criminology and Arts"
+GAS,81.7,82.9,77.3,81.7,4.0,2.18,3.8,3.79,3.2,3.19,"Social Sciences, Communication, Criminology and Arts"
+STEM,80.6,83.6,84.9,84.9,3.79,3.65,3.36,1.74,1.99,2.68,"Engineering, Architecture and Industrial Technology"
+TVL,83.0,89.1,76.3,82.7,2.11,2.48,2.98,2.55,4.57,3.29,"Business, Accountancy, Hospitality and Tourism"
+ABM,84.3,81.4,84.3,86.2,2.68,3.42,4.5,3.23,1.64,2.32,Information Technology and Computing
+GAS,86.3,88.5,81.1,89.5,2.58,3.06,2.64,4.35,3.17,1.95,"Social Sciences, Communication, Criminology and Arts"
+HUMSS,84.2,87.1,77.9,85.6,3.73,2.4,2.94,2.56,2.47,2.44,"Business, Accountancy, Hospitality and Tourism"
+STEM,87.4,91.7,87.1,81.8,3.47,4.77,2.18,3.8,3.93,3.41,Information Technology and Computing
+STEM,84.8,78.6,86.5,86.2,3.98,3.46,2.38,3.35,2.5,5,"Agriculture, Fisheries and Natural Sciences"
+ABM,84.2,79.6,90.3,86.3,2.99,4.87,2.86,3.46,2.55,4.23,Information Technology and Computing
+ABM,86.9,87.4,89.1,84.1,2.29,2.35,2.89,2.0,4.46,2.71,"Business, Accountancy, Hospitality and Tourism"
+STEM,87.2,98.2,79.5,82.9,3.12,4.53,2.61,2.69,2.64,4.02,Information Technology and Computing
+TVL,89.4,87.3,82.9,90.1,3.62,2.15,2.28,4.22,4.22,3.42,"Business, Accountancy, Hospitality and Tourism"
+GAS,85.4,82.9,82.6,88.7,2.18,3.55,2.85,3.5,3.67,2.72,Education and Teacher Training
+HUMSS,85.8,87.1,84.1,91.3,3.11,2.91,4.67,3.68,3.67,1.79,"Social Sciences, Communication, Criminology and Arts"
+STEM,86.8,90.1,83.6,86.9,2.54,4.23,3.96,1,3.35,3.17,"Engineering, Architecture and Industrial Technology"
+TVL,86.1,83.6,85.6,90.6,3.16,1.71,3.41,3.36,2.93,4.34,"Business, Accountancy, Hospitality and Tourism"
+STEM,90.2,86.4,88.2,87.9,4.48,4.31,2.48,4.25,2.56,2.99,"Agriculture, Fisheries and Natural Sciences"
+STEM,82.7,96.3,78.6,84.2,4.78,5,1,2.4,3.12,2.76,"Engineering, Architecture and Industrial Technology"
+STEM,84.8,81.5,91.8,81.9,2.7,2.39,3.34,3.91,3.32,3.06,"Engineering, Architecture and Industrial Technology"
+HUMSS,86.2,84.7,79.8,90.7,1.65,3.05,3.15,4.77,5,3.17,Education and Teacher Training
+TVL,86.6,86.3,79.7,88.1,1.48,4.16,3.3,1,1.14,2.55,Information Technology and Computing
+GAS,81.9,88.0,87.1,82.9,1.95,4.38,3.6,2.4,3.94,2.74,Information Technology and Computing
+GAS,85.8,93.7,93.3,83.0,2.81,4.95,1,4.23,1.96,3.0,Information Technology and Computing
+GAS,82.7,82.9,82.5,82.1,4.04,5,2.81,1.64,3.63,3.13,"Engineering, Architecture and Industrial Technology"
+ABM,85.6,83.3,84.8,86.1,1.03,2.16,1.8,2.54,3.89,3.37,"Business, Accountancy, Hospitality and Tourism"
+TVL,90.2,88.2,79.7,94.5,1.85,1.52,4.67,4.4,2.59,3.22,Education and Teacher Training
+GAS,88.4,85.1,90.8,83.6,1.77,2.62,2.74,4.72,3.69,4.4,Education and Teacher Training
+GAS,85.2,82.1,89.6,89.1,4.25,2.77,1,3.44,4.15,4.31,"Business, Accountancy, Hospitality and Tourism"
+STEM,96.2,96.9,99,92.5,3.15,3.73,1.8,3.9,2.63,3.73,Health Sciences
+STEM,86.4,86.7,80.6,90.0,4.01,3.78,3.21,1.96,1.88,2.41,"Engineering, Architecture and Industrial Technology"
+HUMSS,84.9,84.7,84.9,80.6,1.2,2.5,3.02,4.11,4.28,2.92,Education and Teacher Training
+GAS,84.7,86.6,85.2,75.9,4.12,5,4.27,2.59,2.54,4.3,"Agriculture, Fisheries and Natural Sciences"
+STEM,85.9,88.0,93.2,75.8,4.59,5,2.89,1,2.86,1.92,"Engineering, Architecture and Industrial Technology"
+GAS,82.5,83.5,87.3,84.6,2.42,4.45,2.33,5,3.16,3.36,Education and Teacher Training
+STEM,87.9,81.4,84.4,89.4,5,3.86,3.08,2.4,2.81,2.71,"Agriculture, Fisheries and Natural Sciences"
+STEM,92.0,86.4,93.4,86.8,3.92,4.06,2.12,3.01,2.05,2.15,Information Technology and Computing
+ABM,84.8,84.4,87.5,84.4,2.69,2.38,4.0,4.77,1.97,1.93,Education and Teacher Training
+STEM,91.6,90.4,91.7,89.5,2.82,4.41,2.58,2.39,2.32,3.52,Information Technology and Computing
+TVL,88.4,84.6,83.2,90.3,3.15,2.84,3.13,3.66,3.2,2.78,Education and Teacher Training
+STEM,86.3,83.7,87.8,92.4,3.38,4.43,3.3,3.65,1.65,2.9,"Agriculture, Fisheries and Natural Sciences"
+GAS,84.3,85.5,87.4,89.3,3.56,3.23,1.95,2.67,4.47,3.08,"Social Sciences, Communication, Criminology and Arts"
+STEM,86.9,87.1,88.2,88.0,4.96,2.76,3.31,4.04,2.41,3.92,Health Sciences
+ABM,80.0,82.8,82.9,75.1,1.7,1.43,2.26,3.81,3.88,4.81,"Business, Accountancy, Hospitality and Tourism"
+HUMSS,83.7,81.5,79.3,86.6,2.06,4.23,3.31,3.55,3.94,3.13,"Social Sciences, Communication, Criminology and Arts"
+GAS,89.4,85.9,88.6,89.8,3.78,3.15,3.14,3.92,3.66,2.59,"Social Sciences, Communication, Criminology and Arts"
+TVL,86.5,92.1,82.7,81.5,2.23,4.08,2.65,2.64,2.24,5,Information Technology and Computing
+GAS,86.3,82.6,79.9,93.0,3.29,2.43,3.93,4.55,4.4,3.47,"Social Sciences, Communication, Criminology and Arts"
+GAS,90.4,89.7,91.6,87.0,1.7,5,1.53,4.28,3.28,3.62,Health Sciences
+STEM,89.8,85.9,93.3,89.7,2.35,3.88,2.95,5,2.49,3.9,Health Sciences
+STEM,84.8,88.6,82.1,82.6,3.62,4.06,3.59,2.91,3.42,3.47,"Engineering, Architecture and Industrial Technology"
+STEM,85.2,89.8,88.5,84.8,1.59,4.31,2.81,4.03,3.16,2.69,Health Sciences
+ABM,85.8,84.0,88.9,87.3,2.84,3.1,2.15,4.06,4.58,4.4,"Business, Accountancy, Hospitality and Tourism"
+ABM,86.5,85.9,87.2,86.1,2.39,1.96,2.62,3.88,3.36,3.91,"Business, Accountancy, Hospitality and Tourism"
+STEM,84.1,82.6,89.1,85.4,1.91,3.27,2.58,5,2.44,4.94,Health Sciences
+ABM,87.6,89.4,87.2,80.6,3.21,2.14,1.41,2.6,3.69,4.07,"Business, Accountancy, Hospitality and Tourism"
+HUMSS,82.9,82.0,77.2,84.5,2.22,1.44,3.04,4.01,3.67,2.76,"Social Sciences, Communication, Criminology and Arts"
+GAS,82.7,88.3,80.4,85.1,2.5,2.32,3.98,1.78,3.24,3.83,"Business, Accountancy, Hospitality and Tourism"
+GAS,88.9,86.5,89.2,87.5,3.2,3.74,1.8,1.84,1.9,4.12,Information Technology and Computing
+HUMSS,93.6,91.7,82.8,96.6,2.87,2.5,3.97,3.55,3.02,2.77,"Social Sciences, Communication, Criminology and Arts"
+ABM,82.6,82.5,76.2,82.5,3.33,1.83,5,3.46,3.12,2.99,"Social Sciences, Communication, Criminology and Arts"
+TVL,84.5,85.8,82.8,86.5,1.03,2.46,4.38,5,2.72,2.45,Education and Teacher Training
+HUMSS,88.6,86.0,88.0,87.0,2.07,4.23,2.79,5,2.18,2.67,Health Sciences
+TVL,98.4,87.6,95.4,89.7,3.35,4.45,3.28,2.83,1.79,3.4,"Agriculture, Fisheries and Natural Sciences"
+STEM,85.2,85.7,85.2,91.3,2.97,3.08,4.08,5,3.44,4.72,Education and Teacher Training
+ABM,92.6,92.4,82.0,94.2,3.13,3.07,4.02,3.06,4.11,2.95,"Business, Accountancy, Hospitality and Tourism"
+TVL,81.8,82.1,77.1,90.6,1.67,1.85,2.24,2.18,3.97,3.3,"Business, Accountancy, Hospitality and Tourism"
+TVL,86.2,86.6,83.1,91.6,2.5,2.97,2.96,3.66,4.32,3.07,"Business, Accountancy, Hospitality and Tourism"
+TVL,88.9,89.3,92.6,85.8,2.76,4.78,3.02,2.07,2.98,3.06,"Engineering, Architecture and Industrial Technology"
+GAS,80.8,85.5,76.5,85.0,3.57,3.31,2.14,4.92,3.38,2.82,Education and Teacher Training
+GAS,84.4,80.2,85.6,83.6,3.87,2.05,3.67,1.24,3.15,2.21,Information Technology and Computing
+TVL,84.0,82.5,79.6,93.3,2.39,3.5,3.12,4.64,3.23,1.49,Education and Teacher Training
+STEM,87.0,92.0,99.0,77.0,2.89,5,2.41,2.5,3.04,1.1,"Engineering, Architecture and Industrial Technology"
+HUMSS,85.4,87.8,86.5,91.3,2.75,3.36,2.17,3.84,4.09,3.92,"Social Sciences, Communication, Criminology and Arts"
+GAS,87.7,94.3,78.1,88.1,2.66,2.74,3.44,2.0,3.21,2.68,"Business, Accountancy, Hospitality and Tourism"
+STEM,88.4,88.3,91.6,87.8,3.74,4.7,2.15,4.29,2.07,2.06,Health Sciences
+STEM,86.9,83.4,85.8,85.8,4.34,4.42,2.97,3.38,2.39,2.56,"Engineering, Architecture and Industrial Technology"
+GAS,86.8,84.9,85.4,85.9,3.72,3.49,4.96,3.86,4.63,2.24,"Social Sciences, Communication, Criminology and Arts"
+HUMSS,94.3,93.1,94.1,92.3,1.3,4.92,3.36,4.78,1.09,4.16,Health Sciences
+TVL,89.2,85.6,84.8,91.5,2.7,3.27,2.45,3.28,4.17,4.45,"Business, Accountancy, Hospitality and Tourism"
+STEM,84.1,86.4,83.4,87.6,2.91,1.82,1.78,4.59,1,2.92,Health Sciences
+STEM,89.7,91.5,90.4,86.4,3.12,4.66,2.66,2.62,3.06,3.4,Information Technology and Computing
+STEM,85.8,92.5,90.3,83.1,1.03,5,2.58,5,2.76,3.3,Health Sciences
+STEM,84.7,83.0,83.8,85.2,5,4.45,4.01,4.5,1.56,3.97,"Agriculture, Fisheries and Natural Sciences"
+STEM,82.0,74.9,88.0,86.2,2.12,4.6,2.52,2.85,2.07,4.56,Information Technology and Computing
+TVL,88.0,88.8,78.7,88.6,2.76,3.82,4.35,1,2.98,5,Information Technology and Computing
+GAS,83.8,84.8,85.0,85.3,4.45,4.7,1.57,3.66,1.19,3.44,"Agriculture, Fisheries and Natural Sciences"
+HUMSS,80.9,83.1,76.9,83.6,2.08,3.6,2.74,2.57,3.25,1.38,"Social Sciences, Communication, Criminology and Arts"
+STEM,84.0,81.4,86.9,86.8,2.92,4.8,2.1,2.91,4.09,2.96,Information Technology and Computing
+STEM,90.1,83.8,94.7,85.9,1.73,2.83,1.93,5,1,2.34,Health Sciences
+STEM,84.6,82.2,88.6,90.5,3.42,3.71,2.15,2.78,4.1,2.06,Information Technology and Computing
+TVL,87.4,88.8,92.0,81.5,4.49,4.12,3.99,3.89,1.97,1.46,"Engineering, Architecture and Industrial Technology"
+STEM,88.6,85.8,88.9,84.0,4.34,3.83,1.56,2.39,3.22,2.89,"Engineering, Architecture and Industrial Technology"
+STEM,90.7,93.8,92.1,82.4,4.07,3.98,2.71,4.08,2.11,4.03,Health Sciences
+STEM,90.4,95.7,83.8,87.2,3.2,4.2,1.81,3.45,2.39,3.27,"Agriculture, Fisheries and Natural Sciences"
+ABM,83.3,86.3,77.6,88.9,3.8,3.65,3.25,3.97,3.4,2.97,"Social Sciences, Communication, Criminology and Arts"
+STEM,87.2,86.4,92.4,85.3,4.43,5,3.0,2.59,3.69,3.21,"Engineering, Architecture and Industrial Technology"
+TVL,86.3,92.8,88.4,85.5,3.49,3.71,2.44,1.39,1.83,2.98,Information Technology and Computing
+GAS,91.4,94.2,93.9,82.6,1.74,3.46,1.8,3.49,1.96,4.35,Health Sciences
+HUMSS,84.6,86.5,85.9,79.9,2.63,3.54,2.08,3.71,2.02,3.12,Health Sciences
+GAS,86.7,88.6,82.1,88.0,2.72,3.44,2.84,3.96,2.57,3.32,Education and Teacher Training
+GAS,84.3,85.3,86.1,85.9,5,3.94,2.13,3.35,2.23,3.18,"Engineering, Architecture and Industrial Technology"
+HUMSS,83.8,86.4,86.2,83.1,2.77,2.17,4.97,4.53,4.25,3.1,"Social Sciences, Communication, Criminology and Arts"
+ABM,89.2,99,82.2,87.6,2.08,4.25,3.81,3.66,3.6,5,"Business, Accountancy, Hospitality and Tourism"
+HUMSS,84.3,86.5,88.4,84.0,2.67,3.19,2.61,1.78,3.87,3.89,"Business, Accountancy, Hospitality and Tourism"
+GAS,84.7,92.4,87.6,85.2,3.88,5,1.48,4.04,3.07,3.74,"Agriculture, Fisheries and Natural Sciences"
+STEM,88.7,88.3,90.9,85.1,3.32,5,2.48,1,2.55,2.39,"Engineering, Architecture and Industrial Technology"
+GAS,93.8,93.7,86.2,92.4,3.31,4.21,3.37,4.41,2.48,3.32,"Agriculture, Fisheries and Natural Sciences"
+STEM,88.6,90.4,89.2,85.8,2.81,4.75,1.96,1.9,2.6,2.23,Information Technology and Computing
+STEM,84.3,85.7,95.4,78.7,4.65,3.55,2.64,3.13,1.14,2.72,"Agriculture, Fisheries and Natural Sciences"
+GAS,85.2,82.9,81.9,93.7,2.04,2.84,2.43,5,2.03,2.61,Education and Teacher Training
+STEM,90.2,85.2,94.3,86.4,4.41,5,2.72,2.21,3.35,3.48,"Engineering, Architecture and Industrial Technology"
+TVL,85.8,86.1,85.0,85.0,3.7,3.79,2.48,5,1.74,2.16,"Agriculture, Fisheries and Natural Sciences"
+HUMSS,88.0,89.0,80.9,91.7,1.19,3.38,3.44,4.86,4.27,2.67,Education and Teacher Training
+ABM,87.4,84.6,78.2,87.7,3.75,3.4,2.62,3.24,4.6,5,"Business, Accountancy, Hospitality and Tourism"
+STEM,85.9,82.9,85.6,88.6,2.32,3.53,4.93,3.31,3.11,1.33,Information Technology and Computing
+GAS,79.9,80.3,82.6,89.6,3.01,1.86,4.15,5,4.2,1.64,"Social Sciences, Communication, Criminology and Arts"
+HUMSS,84.4,90.6,83.1,78.9,2.87,3.46,1.73,4.44,4.07,5,"Business, Accountancy, Hospitality and Tourism"
+STEM,85.6,89.5,84.3,81.5,4.19,2.93,2.98,2.59,2.07,3.51,"Agriculture, Fisheries and Natural Sciences"
+TVL,86.8,85.3,87.9,91.0,2.5,3.57,1,3.99,4.04,4.46,"Business, Accountancy, Hospitality and Tourism"
+HUMSS,95.2,89.1,95.1,91.4,3.03,3.54,2.41,2.91,2.45,3.9,Health Sciences
+ABM,83.4,81.7,77.0,89.0,2.44,2.12,3.19,2.49,4.91,4.08,"Business, Accountancy, Hospitality and Tourism"
+STEM,87.7,89.5,88.6,84.8,2.15,4.22,2.22,3.98,2.53,2.26,Health Sciences
+STEM,84.4,88.4,87.1,79.4,2.97,5,2.01,1.94,2.98,2.75,"Engineering, Architecture and Industrial Technology"
+ABM,84.7,91.4,87.5,89.5,2.4,4.4,3.28,4.27,2.86,4.42,Information Technology and Computing
+GAS,86.4,83.7,85.4,87.2,2.08,1.75,3.05,5,2.14,2.92,Education and Teacher Training
+TVL,84.7,88.0,88.0,83.0,3.5,4.51,3.03,2.35,2.56,3.73,"Engineering, Architecture and Industrial Technology"
+STEM,85.7,86.4,87.7,88.9,3.36,4.69,2.36,3.02,3.71,4.48,Information Technology and Computing
+GAS,80.4,82.4,81.4,88.8,2.9,3.34,2.65,4.92,3.6,3.24,Education and Teacher Training
+GAS,82.1,87.3,79.7,86.4,5,5,2.16,4.03,1.73,3.74,"Agriculture, Fisheries and Natural Sciences"
+GAS,86.6,86.3,84.1,91.4,3.89,1.64,3.35,4.06,4.77,3.72,"Social Sciences, Communication, Criminology and Arts"
+STEM,78.5,82.1,83.3,78.5,4.09,4.96,2.28,2.47,2.72,3.48,"Agriculture, Fisheries and Natural Sciences"
+ABM,88.8,90.7,85.9,85.5,3.18,4.71,1.58,1.19,3.09,2.63,Information Technology and Computing
+STEM,92.8,86.9,97.1,85.4,2.95,2.99,1,4.93,1.06,3.76,Health Sciences
+TVL,83.3,86.2,78.4,87.5,3.37,2.4,4.93,4.02,3.81,3.29,"Social Sciences, Communication, Criminology and Arts"
+STEM,81.5,85.3,90.5,80.5,4.03,4.21,2.56,3.01,2.48,2.52,"Engineering, Architecture and Industrial Technology"
+GAS,89.3,88.1,84.3,85.8,3.65,3.87,5,3.82,3.72,2.81,"Social Sciences, Communication, Criminology and Arts"
+GAS,92.1,86.4,89.0,89.9,3.36,2.07,5,4.26,4.33,2.97,"Social Sciences, Communication, Criminology and Arts"
+STEM,93.6,89.2,96.1,88.2,2.89,3.69,2.79,3.4,4.27,4.31,"Agriculture, Fisheries and Natural Sciences"
+STEM,90.6,91.5,96.6,81.5,3.39,2.5,2.56,4.22,1.49,4.23,Health Sciences
+STEM,82.2,81.1,85.2,84.6,2.18,3.45,3.17,5,2.21,3.71,Education and Teacher Training
+STEM,86.3,86.7,85.0,81.8,4.36,4.69,2.79,2.37,1.4,3.93,"Agriculture, Fisheries and Natural Sciences"
+TVL,84.8,90.5,82.4,89.3,3.04,1.93,2.43,2.17,4.0,4.32,"Business, Accountancy, Hospitality and Tourism"
+TVL,87.9,87.8,89.9,86.8,4.18,3.63,2.61,3.61,1,3.47,"Agriculture, Fisheries and Natural Sciences"
+HUMSS,87.9,86.5,85.8,87.5,2.92,2.04,3.31,4.2,3.25,2.29,"Social Sciences, Communication, Criminology and Arts"
+GAS,86.4,91.3,85.5,84.3,2.65,3.1,4.28,2.34,2.43,4.17,Information Technology and Computing
+TVL,84.2,85.4,77.7,89.1,2.68,3.35,2.74,5,3.67,3.17,Education and Teacher Training
+GAS,88.4,87.7,83.7,92.2,2.87,4.09,4.53,4.53,3.86,1.89,Education and Teacher Training
+GAS,84.9,83.7,90.4,87.7,1.91,2.34,2.22,4.24,3.67,3.27,Education and Teacher Training
+STEM,84.1,79.4,87.2,81.3,2.13,2.1,1.97,3.66,2.29,2.3,Information Technology and Computing
+GAS,86.2,89.7,88.1,95.5,2.55,4.17,4.05,5,4.36,3.3,Health Sciences
+HUMSS,83.0,82.1,82.9,87.9,3.16,2.35,4.73,4.43,4.24,3.37,"Social Sciences, Communication, Criminology and Arts"
+GAS,82.8,86.4,78.6,89.7,3.1,2.94,4.57,3.7,3.11,2.99,"Social Sciences, Communication, Criminology and Arts"
+ABM,90.0,86.6,92.8,83.4,2.62,4.5,3.09,2.86,3.38,2.88,Information Technology and Computing
+STEM,86.7,85.2,84.7,86.2,2.84,3.62,2.87,4.13,2.89,3.41,Health Sciences
+HUMSS,85.2,88.8,81.8,81.0,1.85,3.34,3.37,3.56,4.04,3.8,"Business, Accountancy, Hospitality and Tourism"
+STEM,83.8,79.0,83.0,87.4,4.74,4.49,2.93,3.4,2.39,1.94,"Agriculture, Fisheries and Natural Sciences"
+GAS,89.5,84.8,87.5,88.5,2.95,5,2.78,4.42,2.51,2.66,"Agriculture, Fisheries and Natural Sciences"
+STEM,86.2,90.0,86.0,84.8,3.23,4.5,2.93,4.13,2.14,3.31,"Agriculture, Fisheries and Natural Sciences"
+TVL,82.4,86.3,83.7,81.7,1.27,2.42,3.89,4.17,4.15,3.56,"Business, Accountancy, Hospitality and Tourism"
+ABM,85.0,85.9,85.1,83.6,2.53,3.04,2.54,3.09,4.09,3.28,"Business, Accountancy, Hospitality and Tourism"
+HUMSS,83.4,78.8,86.5,86.3,2.78,2.95,3.16,4.01,2.38,2.78,Education and Teacher Training
+GAS,87.1,87.2,92.8,84.0,2.17,3.83,3.0,4.03,2.85,2.81,Health Sciences
+HUMSS,84.8,81.0,80.9,93.7,3.41,1.87,2.3,5,3.09,1.61,"Social Sciences, Communication, Criminology and Arts"
+HUMSS,86.5,83.2,82.7,87.7,1.45,4.36,3.74,4.54,4.14,2.33,"Social Sciences, Communication, Criminology and Arts"
+ABM,86.4,85.5,89.9,77.3,2.66,1.13,3.2,3.06,4.72,3.93,"Business, Accountancy, Hospitality and Tourism"
+HUMSS,84.3,81.7,82.1,94.0,1,2.21,2.04,4.39,2.69,2.27,Education and Teacher Training
+GAS,84.3,82.5,82.2,87.7,1.77,2.56,3.88,4.61,3.24,2.98,Education and Teacher Training
+ABM,81.6,87.1,83.6,78.4,1,3.1,2.85,3.04,3.54,3.33,"Business, Accountancy, Hospitality and Tourism"
+GAS,90.2,84.8,84.8,93.3,2.04,3.38,3.24,5,3.02,3.21,Education and Teacher Training
+GAS,82.5,80.5,76.7,87.1,3.04,2.1,2.69,3.57,3.41,2.16,"Social Sciences, Communication, Criminology and Arts"
+HUMSS,91.5,87.9,80.5,92.8,1.13,2.37,3.9,5,3.55,3.21,Education and Teacher Training
+TVL,89.4,93.0,89.4,87.1,4.34,5,1.86,2.25,2.89,2.54,"Engineering, Architecture and Industrial Technology"
+ABM,89.0,86.7,92.1,92.2,3.27,4.51,2.51,2.51,2.62,3.71,Information Technology and Computing
+GAS,89.5,81.1,91.5,94.7,4.0,5,1,2.86,1,3.12,"Agriculture, Fisheries and Natural Sciences"
+GAS,86.1,85.3,85.2,87.0,1.89,2.39,1.92,4.54,2.96,3.89,Education and Teacher Training
+STEM,89.9,90.0,87.3,91.5,2.51,4.04,1,2.7,3.76,4.32,Information Technology and Computing
+GAS,80.4,86.9,78.9,81.7,3.02,2.93,3.66,4.01,4.52,3.74,"Social Sciences, Communication, Criminology and Arts"
+STEM,87.4,86.2,88.1,86.1,2.96,3.59,2.97,2.69,3.48,2.04,Information Technology and Computing
+GAS,84.5,87.4,77.9,89.8,2.45,2.85,3.1,3.44,1,3.03,Education and Teacher Training
+ABM,84.1,88.2,81.1,81.2,2.54,1.26,2.15,2.61,3.98,4.21,"Business, Accountancy, Hospitality and Tourism"
+STEM,91.1,84.6,89.3,86.3,2.94,4.91,3.62,2.13,2.46,4.8,"Agriculture, Fisheries and Natural Sciences"
+STEM,87.9,85.6,94.6,91.7,1.93,4.64,2.08,2.6,1.16,3.28,"Agriculture, Fisheries and Natural Sciences"
+ABM,86.2,82.5,88.0,86.6,2.66,4.72,3.03,1.98,4.54,3.68,Information Technology and Computing
+HUMSS,94.4,94.4,90.3,94.0,2.23,2.12,1.95,3.29,4.17,4.34,"Business, Accountancy, Hospitality and Tourism"
+STEM,85.6,86.9,88.6,85.6,5,3.44,2.86,2.69,2.69,4.14,"Engineering, Architecture and Industrial Technology"
+STEM,91.0,86.8,88.2,91.1,2.58,5,2.8,3.03,2.08,3.36,Information Technology and Computing
